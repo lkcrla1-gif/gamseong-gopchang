@@ -67,6 +67,7 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:13px;padding:
 .mbar .btn{flex:1;padding:0 6px;font-size:15px}
 @media(min-width:760px){.mbar{display:none}footer{padding-bottom:30px}}
 @media(max-width:640px){.keys{grid-template-columns:1fr 1fr}.why{grid-template-columns:1fr}.set{flex-direction:column;align-items:flex-start}.price{text-align:left}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 </style>
 </head>
 <body>
@@ -90,9 +91,9 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:13px;padding:
     <h2>세트로 깔면 편합니다</h2>
     <p class="sub">인원에 맞춰 세트를 섞어 주문하시면 됩니다.</p>
     <div class="sets">
-      <div class="set best"><div><h3>감성 A세트 · 2~3인</h3><p>모듬한판 소 + 한우곱창전골</p></div><div class="price"><s>95,000원</s><b>85,000원</b></div></div>
-      <div class="set"><div><h3>감성 B세트 · 3~4인</h3><p>모듬한판 중 + 곱창전골 또는 돼지김치구이</p></div><div class="price"><s>107,000원</s><b>95,000원</b></div></div>
-      <div class="set"><div><h3>감성 C세트 · 4~5인</h3><p>모듬한판 대 + 곱창전골 또는 돼지김치구이 + 신라면 리조또</p></div><div class="price"><s>135,900원</s><b>120,000원</b></div></div>
+      <div class="set best"><div><h3>감성 A세트 · 2~3인</h3><p>모듬한판 소 + 한우곱창전골</p></div><div class="price"><s><span class="sr">정가 </span>95,000원</s><b><span class="sr">세트가 </span>85,000원</b></div></div>
+      <div class="set"><div><h3>감성 B세트 · 3~4인</h3><p>모듬한판 중 + 곱창전골 또는 돼지김치구이</p></div><div class="price"><s><span class="sr">정가 </span>107,000원</s><b><span class="sr">세트가 </span>95,000원</b></div></div>
+      <div class="set"><div><h3>감성 C세트 · 4~5인</h3><p>모듬한판 대 + 곱창전골 또는 돼지김치구이 + 신라면 리조또</p></div><div class="price"><s><span class="sr">정가 </span>135,900원</s><b><span class="sr">세트가 </span>120,000원</b></div></div>
     </div>
     <p class="fn">모듬한판: 알곱창 · 대창 · 막창 · 염통 · 우삼겹. 가격은 2026년 12월 매장 메뉴판 기준.</p>
   </section>
