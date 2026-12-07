@@ -49,6 +49,7 @@ h2{font-size:clamp(30px,4vw,46px)}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:4px;font-weight:700;font-size:16px;text-decoration:none;border:1px solid transparent}
 .btn.r{background:var(--red);color:#fff}
 .btn.l{border-color:#ffffff66;color:#fff}
+.btn.n{background:#03c75a;color:#fff}
 .btn:hover{filter:brightness(1.1)}
 a:focus-visible,summary:focus-visible{outline:2px solid #fff;outline-offset:3px}
 .notice{display:block;text-align:center;background:var(--red);color:#fff;font-size:14px;font-weight:700;padding:8px 16px;text-decoration:none}
@@ -160,6 +161,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .stats div:nth-child(n+3){border-top:1px solid var(--line)}
 .nav .links{display:none}
 .nav .btn{margin-left:auto}
+.nav .nb{display:none}
 .pg,.visit,.rv{grid-template-columns:1fr}
 .visit img{aspect-ratio:4/3}
 }
@@ -179,7 +181,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .nav .btn{display:none}
 .notice{font-size:13px}
 .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:#0d0b0af2;border-top:1px solid var(--line)}
-.mbar .btn{flex:1;padding:0 10px}
+.mbar .btn{flex:1;padding:0 6px;font-size:15px}
 footer{padding-bottom:96px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.live.on::before{animation:none}}
@@ -192,6 +194,7 @@ footer{padding-bottom:96px}
     <a class="brand" href="#top"><span class="seal">본점</span><span><b>감성곱창</b><small>동탄호수공원 본점</small></span></a>
     <span class="live" id="live"></span>
     <div class="links"><a href="#reviews">리뷰</a><a href="#quality">품질</a><a href="#price">메뉴·가격</a><a href="#space">공간</a><a href="#faq">자주 묻는 질문</a><a href="#visit">오시는 길</a></div>
+    <a class="btn n nb" href="https://map.naver.com/p/entry/place/1458467874">네이버 예약</a>
     <a class="btn r" href="tel:0313780792">예약 031-378-0792</a>
   </div>
 </nav>
@@ -212,6 +215,7 @@ footer{padding-bottom:96px}
     </div>
     <div class="cta">
       <a class="btn r" href="tel:0313780792">전화 예약</a>
+      <a class="btn n" href="https://map.naver.com/p/entry/place/1458467874">네이버 예약 · 5% 쿠폰</a>
       <a class="btn l" href="#price">메뉴·가격 보기</a>
     </div>
   </div>
@@ -236,7 +240,7 @@ footer{padding-bottom:96px}
       <p class="sub">광고 문구보다 손님 리뷰가 정확합니다. 직접 남겨 주신 리뷰를 네이버에서 그대로 확인해 보세요.</p>
       <div class="cta" style="margin-top:26px">
         <a class="btn r" href="https://m.place.naver.com/restaurant/1458467874/review/visitor">네이버 리뷰 더보기</a>
-        <a class="btn l" href="https://map.naver.com/p/entry/place/1458467874">네이버 예약 · 5% 할인 쿠폰</a>
+        <a class="btn n" href="https://map.naver.com/p/entry/place/1458467874">네이버 예약 · 5% 할인 쿠폰</a>
       </div>
       <p class="asof">2026년 12월 6일 네이버 플레이스 기준</p>
     </div>
@@ -334,6 +338,7 @@ footer{padding-bottom:96px}
       <p class="book">주말 저녁과 단체는 미리 전화 주시면 자리를 맡아 둘게요.</p>
       <div class="cta">
         <a class="btn r" href="tel:0313780792">전화 예약</a>
+        <a class="btn n" href="https://map.naver.com/p/entry/place/1458467874">네이버 예약</a>
         <a class="btn l" href="https://map.naver.com/p/entry/place/1458467874">네이버 지도</a>
       </div>
     </div>
@@ -348,7 +353,7 @@ footer{padding-bottom:96px}
   </div>
 </footer>
 
-<div class="mbar"><a class="btn r" href="tel:0313780792">전화 예약</a><a class="btn l" href="https://map.naver.com/p/entry/place/1458467874">길찾기</a></div>
+<div class="mbar"><a class="btn r" href="tel:0313780792">전화 예약</a><a class="btn n" href="https://map.naver.com/p/entry/place/1458467874">네이버 예약</a><a class="btn l" href="https://map.naver.com/p/entry/place/1458467874">길찾기</a></div>
 
 <script>
 {
