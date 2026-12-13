@@ -96,7 +96,7 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:13px;padding:
 </header>
 
 <main class="wrap">
-  <section style="border-top:0">
+  <section style="border-top:0" class="ev26">
     <div class="ev" id="event">
       <span class="tag">12/14 ~ 12/31</span>
       <h2>반도체인 송년회 특별 할인 이벤트</h2>
@@ -162,5 +162,6 @@ document.getElementById('share').addEventListener('click', async () => {
   } catch (e) { prompt('아래 주소를 복사하세요', url); }
 });
 </script>
+<script>if(new Date()>=new Date("2027-01-01T00:00:00+09:00"))document.querySelectorAll(".ev26").forEach(e=>e.remove());</script>
 </body>
 </html>

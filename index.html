@@ -188,10 +188,23 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 footer{padding-bottom:96px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.live.on::before{animation:none}}
+.notice.ev26{background:#f5c542;color:#0d0b0a;font-size:15px;font-weight:900;padding:10px 16px}
+.evbadge{display:inline-flex;align-items:center;gap:10px;background:#f5c542;color:#0d0b0a;border-radius:10px;padding:10px 16px;margin:0 0 16px;text-decoration:none;font-weight:900;box-shadow:0 6px 24px #f5c54240}
+.evbadge b{font-size:clamp(20px,4.2vw,30px);line-height:1.1}
+.evbadge span{font-size:14px;font-weight:700;line-height:1.35}
+.evsec{background:#1d1708;border-top:3px solid #f5c542;border-bottom:3px solid #f5c542;padding:30px 0}
+.evsec .wrap{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.evsec .tag{display:inline-block;background:#f5c542;color:#0d0b0a;font-weight:900;font-size:13px;padding:2px 9px;border-radius:4px}
+.evsec h2{color:#f5c542;font:900 clamp(24px,4vw,34px)/1.25 "Noto Serif KR",serif;margin:8px 0 6px}
+.evsec .big{font-size:clamp(22px,3.6vw,30px);font-weight:900;margin:0 0 10px}
+.evsec ul{margin:0;padding-left:18px;color:#e9dfd5;font-size:15px}
+.evsec .go{display:flex;flex-direction:column;gap:10px;min-width:220px}
+.mev{display:none}
+@media(max-width:759px){.mev{display:block;position:fixed;left:0;right:0;bottom:calc(70px + env(safe-area-inset-bottom,0px));z-index:29;background:#f5c542;color:#0d0b0a;text-align:center;font-weight:900;font-size:14px;padding:7px 10px;text-decoration:none}footer{padding-bottom:130px}}
 </style>
 </head>
 <body>
-<a class="notice" href="group.html#event">반도체인 송년회 10% 할인 · 12/14~12/31 · 사원증·명함 인증 →</a>
+<a class="notice ev26" href="#event">반도체인 송년회 10% 할인 · 12/14~12/31 · 사원증·명함 인증 →</a>
 <nav class="nav" aria-label="주요 메뉴">
   <div class="wrap">
     <a class="brand" href="#top"><img class="seal" src="img/logo.png?v=52897c93" alt="감성곱창 로고" width="40" height="40"><span><b>감성곱창</b><small>동탄호수공원 본점</small></span></a>
@@ -209,6 +222,7 @@ footer{padding-bottom:96px}
     <img src="img/q_tongs.jpg?v=208433ee" alt="">
   </div>
   <div class="wrap">
+    <a class="evbadge ev26" href="#event"><b>반도체인 10% 할인</b><span>송년회 특별 이벤트<br>12/14 ~ 12/31</span></a><br>
     <a class="proof" href="#reviews"><span class="stars" aria-hidden="true">★★★★★</span><b>4.86</b><span>네이버 리뷰 <b>2,794</b>개</span></a>
     <h1>곱이 꽉 찬<br><em>한우</em> 알곱창</h1>
     <div class="keys">
@@ -223,6 +237,25 @@ footer{padding-bottom:96px}
     </div>
   </div>
 </header>
+
+<section class="evsec ev26" id="event" aria-label="반도체인 송년회 특별 할인 이벤트">
+  <div class="wrap">
+    <div>
+      <span class="tag">12월 14일 ~ 12월 31일</span>
+      <h2>반도체인 송년회 특별 할인 이벤트</h2>
+      <p class="big">반도체 관련 종사자 10% 할인</p>
+      <ul>
+        <li>대상: 반도체 장비·소재·부품·협력업체 등 반도체 관련 업종 종사자</li>
+        <li>인증: 테이블당 1명 사원증 또는 명함</li>
+        <li>타 할인 및 쿠폰 중복 적용 불가</li>
+      </ul>
+    </div>
+    <div class="go">
+      <a class="btn r" href="tel:0313780792">전화 예약 031-378-0792</a>
+      <a class="btn l" href="group.html">단체 회식 안내 (최대 56명)</a>
+    </div>
+  </div>
+</section>
 
 <section class="stats" aria-label="숫자로 보는 본점">
   <div><b>56<small>석</small></b><span>최대 단체석</span></div>
@@ -357,6 +390,7 @@ footer{padding-bottom:96px}
   </div>
 </footer>
 
+<a class="mev ev26" href="#event">반도체인 10% 할인 · 12/31까지 · 사원증·명함 인증</a>
 <div class="mbar"><a class="btn r" href="tel:0313780792">전화 예약</a><a class="btn n" href="https://map.naver.com/p/entry/place/1458467874">네이버 예약</a><a class="btn l" href="https://map.naver.com/p/entry/place/1458467874">길찾기</a></div>
 
 <script>
@@ -383,5 +417,6 @@ if (open) L.classList.add('on');
 document.getElementById('today').textContent = h >= o && h < lo ? `지금 영업 중 · 오늘 라스트오더 ${lo}:00` : h >= lo && h < c ? `곧 마감해요 · 영업 종료 ${c}:00` : h < o ? `오늘 ${o}:00에 문을 열어요` : `오늘 영업 종료 · 내일 ${H[(now.getDay()+1)%7][0]}:00 오픈`;
 }
 </script>
+<script>if(new Date()>=new Date("2027-01-01T00:00:00+09:00"))document.querySelectorAll(".ev26").forEach(e=>e.remove());</script>
 </body>
 </html>
