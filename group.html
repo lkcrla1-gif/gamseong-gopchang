@@ -109,6 +109,12 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:13px;padding:
       </ul>
       <div class="cta" style="margin-top:16px"><a class="btn r" href="tel:0313780792">전화로 예약 031-378-0792</a></div>
     </div>
+    <div class="why" style="margin-top:14px">
+      <div><b>협력업체도 되나요?</b><span>네. 반도체 장비·소재·부품·협력업체에서 일하시는 분 모두 해당됩니다.</span></div>
+      <div><b>몇 명이 인증해야 하나요?</b><span>테이블당 한 분만 사원증이나 명함을 보여 주시면 됩니다.</span></div>
+      <div><b>가족 모임도 되나요?</b><span>네. 가족 중 한 분이 반도체 관련 일을 하시면 그 테이블에 적용됩니다.</span></div>
+      <div><b>다른 할인과 같이 되나요?</b><span>아니요. 다른 할인·쿠폰과는 함께 쓸 수 없습니다.</span></div>
+    </div>
   </section>
   <section>
     <h2>세트로 깔면 편합니다</h2>
@@ -145,7 +151,8 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:13px;padding:
     </div>
     <div class="share">
       <b>총무님께</b> — 이 페이지 주소를 팀장님·팀원 단톡방에 그대로 보내시면 됩니다.
-      <div class="cta" style="margin-top:12px"><button class="btn l" id="share" type="button">링크 공유 / 복사</button></div>
+      <div class="cta" style="margin-top:12px"><button class="btn l" id="share" type="button">링크 공유 / 복사</button><button class="btn l" id="copymsg" type="button">단톡방 안내 문구 복사</button></div>
+      <pre id="msg" style="white-space:pre-wrap;font:inherit;font-size:14px;color:var(--mut);margin:12px 0 0"></pre>
     </div>
   </section>
 </main>
@@ -161,6 +168,24 @@ document.getElementById('share').addEventListener('click', async () => {
     await navigator.clipboard.writeText(url); b.textContent = '링크를 복사했어요';
   } catch (e) { prompt('아래 주소를 복사하세요', url); }
 });
+</script>
+<script>
+(() => {
+  const ev = new Date() < new Date("2027-01-01T00:00:00+09:00");
+  const msg = ['[회식 장소 안내] 감성곱창 동탄호수공원본점',
+    '· 동탄호수공원 앞 (산척동 상아프라자 B203~205호)',
+    '· 최대 56명 단체석, 직원이 구워 드림',
+    '· 법인카드 결제, 영수증 나눠 발행',
+    '· 옆 건물 리버파크 주차 3시간 무료',
+    ev ? '· 반도체 관련 종사자 10% 할인 (12/31까지, 테이블당 1명 사원증·명함 인증, 다른 할인·쿠폰 중복 불가)' : '',
+    '· 예약 031-378-0792',
+    'https://lkcrla1-gif.github.io/gamseong-gopchang/group.html'].filter(Boolean).join('\n');
+  document.getElementById('msg').textContent = msg;
+  document.getElementById('copymsg').addEventListener('click', async e => {
+    try { await navigator.clipboard.writeText(msg); e.target.textContent = '문구를 복사했어요'; }
+    catch (x) { prompt('아래 문구를 복사하세요', msg); }
+  });
+})();
 </script>
 <script>if(new Date()>=new Date("2027-01-01T00:00:00+09:00"))document.querySelectorAll(".ev26").forEach(e=>e.remove());</script>
 </body>
